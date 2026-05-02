@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Trendy Trade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="dashboard.html" class="logo"><img src="https://appexvault.com/assets/images/app-logo.png" alt="Trendy Trade" /> Trendy <span>Trade.</span></a>
+      <ul class="nav__lists" id="navlists">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="crypto.html">Crypto</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="#deposit">Deposit</a></li>
+        <i class="ri-sun-fill" title="Light Mood" id="dark-toggle"></i>
+      </ul>
+      <a href="index.html" id="logout-btn" class="btn signin-btn">Logout</a>
+      <button data-menu-button class="hamberger-btn" type="button" aria-label="Open menu">
+        <i class="ri-menu-fill"></i>
+      </button>
+    </nav>
+
+    <main class="dashboard">
+      <section class="dashboard-hero" id="overview">
+        <div class="container dashboard__container">
+          <div class="dashboard-hero__card">
+            <span class="small-card">Fast access</span>
+            <h1 class="heading">Manage your crypto with Trendy Trade</h1>
+            <p>
+              Track deposits, monitor balances, and deploy trading capital from one polished dashboard.
+              Designed for fast crypto decisions and secure portfolio control.
+            </p>
+            <div class="home__btns">
+              <a href="#deposit" class="btn btn-primary">Deposit Capital</a>
+              <a href="#trade" class="btn btn-secondary">Start Trading</a>
+            </div>
+            <p class="form-note" id="dashboard-welcome">Logged in as: Guest</p>
+          </div>
+
+          <div class="dashboard-stats">
+            <div class="dashboard-card">
+              <p class="card-label">Current balance</p>
+              <h2 id="account-balance">$0.00</h2>
+            </div>
+            <div class="dashboard-card">
+              <p class="card-label">Deposited</p>
+              <h2 id="deposited-amount">$0.00</h2>
+            </div>
+            <div class="dashboard-card">
+              <p class="card-label">Open trades</p>
+              <h2 id="open-trades">0</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="deposit" id="deposit">
+        <div class="container dashboard__container">
+          <div class="section-card">
+            <h2>Deposit Capital</h2>
+            <p>Fund your account now to begin trading Bitcoin, Ethereum, and top crypto assets.</p>
+            <div class="wallet-card">
+              <p class="card-label">BTC deposit address</p>
+              <div class="wallet-info">
+                <code id="btc-wallet-address">bc1q2x3y4z5abcd6789efgh012ijklmnopqrstuvwx</code>
+                <button type="button" id="copy-wallet-btn" class="btn btn-secondary">Copy address</button>
+              </div>
+              <p class="wallet-note">Send BTC to this wallet to fund your account. Deposits remain pending until backend approval.</p>
+            </div>
+            <form id="deposit-form" class="auth-form">
+              <div class="form-group">
+                <label for="deposit-amount">Amount (USD)</label>
+                <input id="deposit-amount" name="amount" type="number" min="1" placeholder="Enter amount" required />
+              </div>
+              <button type="submit" class="btn btn-primary">Deposit Now</button>
+              <div class="form-feedback" id="deposit-feedback" role="status"></div>
+              <p class="form-note" id="deposit-status">Approval Status: Pending backend review.</p>
+            </form>
+          </div>
+
+          <div class="section-card" id="trade">
+            <h2>Start Trading</h2>
+            <p>Choose a plan and launch your first position instantly.</p>
+            <div class="trade-plan">
+              <h3>Quick Start</h3>
+              <p>Deploy your deposited funds into the platform’s recommended trading setup.</p>
+              <button id="start-trading-btn" class="btn btn-primary">Start Trading</button>
+              <div class="form-feedback" id="trade-feedback" role="status"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="faq">
+      <div class="container footer__container">
+        <div class="footer__col first">
+          <a href="index.html" class="logo"><img src="https://appexvault.com/assets/images/app-logo.png" alt="Trendy Trade" /> Trendy <span>Trade.</span></a>
+          <p>Secure crypto management, live deposits, and easy trading access all in one local dashboard.</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col second">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="dashboard.html">Dashboard</a></li>
+              <li><a href="crypto.html">Crypto</a></li>
+              <li><a href="services.html">Services</a></li>
+            </ul>
+          </div>
+          <div class="footer__col third">
+            <h3>Partnership</h3>
+            <ul>
+              <li><a href="javascript:void(0)">Partners</a></li>
+              <li><a href="javascript:void(0)">Preseller Program</a></li>
+              <li><a href="javascript:void(0)">All Labs</a></li>
+              <li><a href="javascript:void(0)">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,404 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>trendytrade.com</title>
+    <meta
+      name="description"
+      content="Your Crypto, Our Guarantee. Explore Trendy Trade as the best cryptocurrency service. Discover features and leverage agile frameworks for your financial growth."
+    />
+    <meta
+      name="keywords"
+      content="cryptocurrency, trendytrade.com, Trendy Trade, crypto service, crypto trading, blockchain, bitcoin, ethereum, secure crypto platform"
+    />
+    <meta name="author" content="Trendy Trade" />
+    <link rel="shortcut icon" href="https://appexvault.com/assets/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="nav">
+      <a href="index.html" class="logo">Trendy <span>Trade.</span></a>
+      <ul class="nav__lists" id="navlists">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crypto.html">Crypto</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <i class="ri-sun-fill" title="Light Mood" id="dark-toggle"></i>
+      </ul>
+      <a href="login.html" class="btn signin-btn">Sign In</a>
+      <button data-menu-button class="hamberger-btn" type="button" aria-label="Open menu">
+        <i class="ri-menu-fill"></i>
+      </button>
+    </nav>
+
+    <section class="home" id="home">
+      <div class="container home__container">
+        <div class="home__col first">
+          <div class="small-card">Your Crypto, Our Guarantee.</div>
+          <h1 class="heading">Make Your Money Work for You with Trendy Trade.</h1>
+          <p class="home__description">
+            Why let your tokens sit idle when they can work tirelessly for you?
+            Stake BTC to unlock real yields from real mining operations. Your
+            crypto, our guarantee.
+          </p>
+          <div class="home__btns">
+            <a href="register.html" class="btn btn-primary">Get Started Now</a>
+            <a href="#features" class="btn btn-secondary">All Features</a>
+          </div>
+        </div>
+
+        <div class="home__col right">
+          <div class="home-image">
+            <img src="https://appexvault.com/assets/images/hero-img.png" alt="Trendy Trade hero" />
+          </div>
+        </div>
+
+        <div class="blob"></div>
+      </div>
+    </section>
+
+    <section class="market" id="market">
+      <div class="container market__container">
+        <div class="header__text">
+          <h2>Live market prices</h2>
+          <p>Top 4 cryptocurrencies by market cap (USD).</p>
+        </div>
+
+        <div class="market__meta">
+          <span class="market__status" id="market-status">Loading prices...</span>
+          <span class="market__updated" id="market-updated"></span>
+        </div>
+
+        <div class="market__grid" id="market-grid" data-count="4"></div>
+        <div class="market__cta">
+          <a href="crypto.html" class="btn btn-primary">View top 100</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="chart" id="chart">
+      <div class="container chart__container">
+        <div class="header__text">
+          <h2>Price chart: <span id="chart-title">Select a coin</span></h2>
+          <p id="chart-subtitle">Click a coin to load its price trend.</p>
+        </div>
+
+        <div class="chart__panel">
+          <div class="chart__meta">
+            <span class="chart__status" id="chart-status">Waiting for data...</span>
+            <span class="chart__updated" id="chart-updated"></span>
+          </div>
+
+          <div class="chart__ranges" role="tablist" aria-label="Price range">
+            <button class="chart__range is-active" type="button" data-range="1">24H</button>
+            <button class="chart__range" type="button" data-range="7">1W</button>
+            <button class="chart__range" type="button" data-range="30">1M</button>
+            <button class="chart__range" type="button" data-range="365">1Y</button>
+            <button class="chart__range" type="button" data-range="1825">5Y</button>
+          </div>
+
+          <div class="chart__canvas-wrap">
+            <canvas id="market-chart" aria-label="Market prices chart" role="img"></canvas>
+          </div>
+
+          <div class="chart__legend" id="chart-legend"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="works">
+      <div class="container work__container">
+        <div class="header__text">
+          <h2>How it works</h2>
+          <p>
+            A simple, secure, and transparent flow that keeps your crypto
+            experience fast and protected.
+          </p>
+        </div>
+
+        <div class="works__cards">
+          <div class="work__card">
+            <div class="work__icon first">1</div>
+            <h3 class="work__title">Join Easily Everyone Is Welcome</h3>
+            <p class="work__description">
+              Whether you're taking your first step into Bitcoin or bringing
+              substantial capital, Trendy Trade is built for investors of every
+              level. Simply transfer your Bitcoin securely to our audited wallet;
+              your funds remain under your control until you choose to activate.
+              No intimidating barriers, no one-size-fits-all rules: contributions
+              of any meaningful size combine to unlock professional-grade
+              opportunities together.
+            </p>
+          </div>
+
+          <img src="https://appexvault.com/assets/images/arrow.png" alt="Arrow" />
+
+          <div class="work__card">
+            <div class="work__icon second">2</div>
+            <h3 class="work__title">Choose Your Path & Activate</h3>
+            <p class="work__description">
+              Once your deposit is confirmed, select your preferred mining and/or
+              staking allocation based on your capital and goals. We then activate
+              your chosen setup, putting your Bitcoin to work in efficient
+              industrial mining facilities and secure staking protocols. Running
+              optimized hardware in low-cost, reliable environments, our team
+              manages all operations so you skip hardware purchases, electricity
+              concerns, and technical details entirely.
+            </p>
+          </div>
+
+          <img src="https://appexvault.com/assets/images/arrow.png" alt="Arrow" />
+
+          <div class="work__card">
+            <div class="work__icon third">3</div>
+            <h3 class="work__title">Earn & Receive Proportional Rewards*.</h3>
+            <p class="work__description">
+              Earn real Bitcoin from proof-of-work mining (block rewards + fees)
+              and/or staking yields distributed proportionally based on your
+              contribution and activated preference. Everything is transparent
+              and traceable on-chain. Receive payouts straight to your wallet on
+              your preferred schedule (weekly or monthly). Withdraw anytime,
+              reinvest to compound, or hold full flexibility with no hidden fees
+              or surprises.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container about__container">
+        <div class="about__col">
+          <h2 class="heading">The high speed top quick resolution.</h2>
+          <p class="description">
+            Leverage agile frameworks to provide a robust synopsis for high
+            level overviews. Iterative approach to corporate strategy foster
+            collaborative.
+          </p>
+          <a id="learn-btn" href="#features" class="learn-btn">
+            Learn More <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+
+        <div class="about__col right">
+          <div class="about-image">
+            <img src="https://appexvault.com/assets/images/img-1.png" alt="About image" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container features__container">
+        <div class="header__text">
+          <h2>Profit Setups & Fees</h2>
+          <p>
+            At Trendy Trade, your rewards come directly from Bitcoin's network — no
+            fixed guarantees, just fair, proportional shares of real mining block
+            rewards + transaction fees (and/or staking yields if selected).
+            Everything is on-chain verifiable. We focus on efficiency to give you
+            the best possible net exposure in any market.
+          </p>
+          <p><strong>Choose Your Setup</strong> (users select one during activation)</p>
+        </div>
+
+        <div class="feature__row">
+          <div class="feature__col">
+            <div class="card-top">
+              <img src="https://appexvault.com/assets/images/w-1.png" alt="Mining" />
+              <h3>Mining-Focused (Proof-of-Work Priority)</h3>
+            </div>
+            <p>Direct exposure to Bitcoin security and block rewards.</p>
+            <ul>
+              <li>Funds optimized ASIC hashrate in low-cost sites.</li>
+              <li>Earns proportional BTC from blocks + fees.</li>
+              <li>Built for long-term BTC accumulation.</li>
+              <li>Captures upside from network participation.</li>
+            </ul>
+            <a href="register.html" class="btn btn-primary">Get Started</a>
+          </div>
+
+          <div class="feature__col">
+            <div class="card-top">
+              <img src="https://appexvault.com/assets/images/w-2.png" alt="Balanced" />
+              <h3>Balanced Mining + Staking</h3>
+            </div>
+            <p>Balanced exposure for diversified yield.</p>
+            <ul>
+              <li>Split between mining and non-custodial BTC staking (e.g., Babylon-style).</li>
+            </ul>
+            <p>
+              <strong>How staking works:</strong> BTC is time-locked on-chain under
+              your control to secure compatible PoS networks and earn variable rewards.
+              Unstake anytime.
+            </p>
+            <ul>
+              <li>Smoother returns from PoW + staking.</li>
+              <li>Moderate risk/reward balance.</li>
+            </ul>
+            <a href="register.html" class="btn btn-primary">Get Started</a>
+          </div>
+
+          <div class="feature__col">
+            <div class="card-top">
+              <img src="https://appexvault.com/assets/images/w-3.png" alt="Staking" />
+              <h3>Staking-Focused (Lower Volatility Lean)</h3>
+            </div>
+            <p>Prioritizes secure staking yields over mining.</p>
+            <ul>
+              <li>Primary allocation to vetted staking for steadier BTC rewards.</li>
+              <li>Minimal mining exposure.</li>
+              <li>For conservative holders who want compounding.</li>
+            </ul>
+            <a href="register.html" class="btn btn-primary">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container services__container">
+        <div class="services__col first">
+          <h2 class="heading services-heading">The high speed top quick resolution</h2>
+
+          <div class="services__cards">
+            <div class="service-card">
+              <img src="https://appexvault.com/assets/images/w-1.png" alt="Cash out" />
+              <div class="card-text">
+                <h4>CASH OUT FAST AND INSTANT</h4>
+                <p>
+                  Leverage agile frameworks to provide a robust synopsis for
+                  high level overviews.
+                </p>
+              </div>
+            </div>
+
+            <div class="service-card">
+              <img src="https://appexvault.com/assets/images/w-2.png" alt="Security" />
+              <div class="card-text">
+                <h4>Maintain Security</h4>
+                <p>
+                  But I must explain to you how all this mistaken idea of
+                  denouncing pleasure and praising pain.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="home__btns services__btns">
+            <a href="register.html" class="btn btn-primary">Get Started Now</a>
+            <a href="#features" class="btn btn-secondary">All Features</a>
+          </div>
+        </div>
+
+        <div class="services__col right">
+          <div class="service-image">
+            <img src="https://appexvault.com/assets/images/img-2.png" alt="Services" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="partners">
+      <div class="container partners__container">
+        <div class="header__text">
+          <h2>Our trusted partners</h2>
+        </div>
+        <div class="brands__images">
+          <img src="https://appexvault.com/assets/images/brand-1.png" alt="Partner 1" />
+          <img src="https://appexvault.com/assets/images/brand-2.png" alt="Partner 2" />
+          <img src="https://appexvault.com/assets/images/brand-3.png" alt="Partner 3" />
+          <img src="https://appexvault.com/assets/images/brand-4.png" alt="Partner 4" />
+          <img src="https://appexvault.com/assets/images/brand-5.png" alt="Partner 5" />
+        </div>
+      </div>
+    </section>
+
+    <section class="action">
+      <div class="container action__container">
+        <h2 class="heading">
+          200K+ People joined us.<br />
+          When are you joining?
+        </h2>
+        <a href="register.html" class="btn btn-primary">Get Started</a>
+      </div>
+    </section>
+
+    <footer class="footer" id="faq">
+      <div class="container footer__container">
+        <div class="footer__col first">
+          <a href="index.html" class="logo">
+            <img src="https://appexvault.com/assets/images/app-logo.png" alt="App logo" />Trendy Trade.
+          </a>
+          <p>
+            Experience top-tier cryptocurrency services with unparalleled
+            security and ease. Start today and navigate the crypto world with
+            confidence. Your trusted partner in digital finance.
+          </p>
+          <div class="footer__socials">
+            <i class="ri-instagram-fill"></i>
+            <i class="ri-facebook-box-fill"></i>
+            <i class="ri-twitter-fill"></i>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <div class="footer__col second">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#features">Features</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="services.html">Services</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col third">
+            <h3>Partnership</h3>
+            <ul>
+              <li><a href="javascript:void(0)">Partners</a></li>
+              <li><a href="javascript:void(0)">Preseller Program</a></li>
+              <li><a href="javascript:void(0)">All Labs</a></li>
+              <li><a href="javascript:void(0)">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+    <script>
+      const lenis = new Lenis();
+      lenis.on('scroll', (e) => {});
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+    </script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper('.mySwiper', {
+        pagination: {
+          el: '.swiper-pagination',
+          dynamicBullets: true,
+        },
+      });
+    </script>
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin | Trendy Trade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="index.html" class="logo"><img src="https://appexvault.com/assets/images/app-logo.png" alt="Trendy Trade" /> Trendy <span>Trade.</span></a>
+      <ul class="nav__lists" id="navlists">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <i class="ri-sun-fill" title="Light Mood" id="dark-toggle"></i>
+      </ul>
+      <a href="index.html" class="btn signin-btn">Back</a>
+      <button data-menu-button class="hamberger-btn" type="button" aria-label="Open menu">
+        <i class="ri-menu-fill"></i>
+      </button>
+    </nav>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="page-card">
+          <div id="admin-login-view">
+            <span class="small-card">Admin access</span>
+            <h1>Admin Dashboard</h1>
+            <p>Sign in with your admin credentials to review deposits and approve funding requests.</p>
+            <form id="admin-login-form" class="auth-form">
+              <div class="form-group">
+                <label for="admin-email">Email address</label>
+                <input id="admin-email" name="email" type="email" placeholder="admin@trendytrade.com" required />
+              </div>
+              <div class="form-group">
+                <label for="admin-password">Password</label>
+                <input id="admin-password" name="password" type="password" placeholder="Enter admin password" required />
+              </div>
+              <button type="submit" class="btn btn-primary">Sign In</button>
+              <div class="form-feedback" id="admin-feedback" role="status"></div>
+            </form>
+          </div>
+
+          <div id="admin-panel-view" class="hidden">
+            <div class="admin-header">
+              <span class="small-card">Admin mode</span>
+              <h1>Approval center</h1>
+              <p>Review customer deposit requests and approve transactions from a single admin interface.</p>
+              <div class="home__btns">
+                <button id="admin-refresh-btn" class="btn btn-secondary">Refresh</button>
+                <button id="admin-logout-btn" class="btn btn-primary">Logout</button>
+              </div>
+              <div class="admin-summary" id="admin-summary"></div>
+            </div>
+
+            <div class="section-card admin-list-card">
+              <h2>Deposit requests</h2>
+              <div id="deposit-list" class="admin-table"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer" id="faq">
+      <div class="container footer__container">
+        <div class="footer__col first">
+          <a href="index.html" class="logo"><img src="https://appexvault.com/assets/images/app-logo.png" alt="Trendy Trade" /> Trendy <span>Trade.</span></a>
+          <p>Admin access for Trendy Trade, including deposit approvals, user summaries, and request management.</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col second">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="login.html">Login</a></li>
+              <li><a href="dashboard.html">Dashboard</a></li>
+              <li><a href="services.html">Services</a></li>
+            </ul>
+          </div>
+          <div class="footer__col third">
+            <h3>Partnership</h3>
+            <ul>
+              <li><a href="javascript:void(0)">Partners</a></li>
+              <li><a href="javascript:void(0)">Preseller Program</a></li>
+              <li><a href="javascript:void(0)">All Labs</a></li>
+              <li><a href="javascript:void(0)">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

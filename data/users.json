@@ -1,0 +1,9 @@
+[
+  {
+    "name": "test",
+    "email": "test@gmail.com",
+    "passwordHash": "$2a$10$0zxtlDrykPlffmlt8CU5gOtJER7phPPiuRm7w.eYbiBocRrOTlwU.",
+    "trades": 0,
+    "createdAt": "2026-05-02T20:17:47.187Z"
+  }
+]

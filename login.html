@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Trendy Trade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="index.html" class="logo"><img src="https://appexvault.com/assets/images/app-logo.png" alt="Trendy Trade" /> Trendy <span>Trade.</span></a>
+      <ul class="nav__lists" id="navlists">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crypto.html">Crypto</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <i class="ri-sun-fill" title="Light Mood" id="dark-toggle"></i>
+      </ul>
+      <a href="login.html" class="btn signin-btn">Sign In</a>
+      <button data-menu-button class="hamberger-btn" type="button" aria-label="Open menu">
+        <i class="ri-menu-fill"></i>
+      </button>
+    </nav>
+    <main class="page-main">
+      <div class="container">
+        <div class="page-card">
+          <span class="small-card">Secure access</span>
+          <h1>Sign in to Trendy Trade</h1>
+          <p>Access your crypto dashboard, deposits, and live market tools with one secure login.</p>
+          <form id="login-form" class="auth-form">
+            <div class="form-group">
+              <label for="login-email">Email address</label>
+              <input id="login-email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input id="login-password" name="password" type="password" placeholder="Enter your password" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Sign In</button>
+            <p class="form-note">Don’t have an account? <a href="register.html">Create one</a>.</p>
+            <div class="form-feedback" id="login-feedback" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer class="footer" id="faq">
+      <div class="container footer__container">
+        <div class="footer__col first">
+          <a href="index.html" class="logo"><img src="https://appexvault.com/assets/images/app-logo.png" alt="Trendy Trade" /> Trendy <span>Trade.</span></a>
+          <p>Top crypto insights and trusted trading tools, all available locally in your browser.</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col second">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="crypto.html">Crypto</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="services.html">Services</a></li>
+            </ul>
+          </div>
+          <div class="footer__col third">
+            <h3>Partnership</h3>
+            <ul>
+              <li><a href="javascript:void(0)">Partners</a></li>
+              <li><a href="javascript:void(0)">Preseller Program</a></li>
+              <li><a href="javascript:void(0)">All Labs</a></li>
+              <li><a href="javascript:void(0)">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
+
+
+
